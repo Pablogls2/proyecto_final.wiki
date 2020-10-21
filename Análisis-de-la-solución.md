@@ -44,3 +44,99 @@ Los requisitos de información representan entidades e información con las que 
 * RI3.Partido. Representa los objetos de los partidos que los usuarios van a jugar y guardan información como nickname y correo de ambos contrincantes, el resultado y fotografías del partido.
 * RI4.Pistas. Representan las pistas del club y tienen datos como  los extras que se pueden elegir ( luz, sistema de limpieza, tipo de suelo) , estado ( disponible o no disponible) y precio.
 
+
+# Análisis de escenarios
+## Casos de uso
+En este apartado veremos los casos de uso del sistema, los cuales describirán una acción o actividad, dichos casos de uso son extraídos de los requisitos funcionales de nuestro sistema.
+
+**Actores del sistema**
+
+Los actores del sistema son todas las entidades externas al sistema e interactúa con el demandando tareas. Incluye a usuarios físicos y no físicos externos al sistema. Los actores de la aplicación son:
+
+![](C:\Users\pablo\Escritorio\d.png)  Usuario Android. Se trata de un usuario normal con una     		cuenta registrada que interacciona con la aplicación 			Android para reservar pistas, quedar con contactos, etc.
+
+	Usuario no registrado. Este tipo de usuario no podrá acceder a la aplicación Android hasta que no formalice una cuenta, tras ello se convertirá en un usuario Android.
+
+
+	Administrador. Este es un usuario especial que interactuará con la aplicación de administración para gestionar el sistema principal.
+
+Diagramas de casos de uso
+El diagrama de casos de uso representa la forma en como un Cliente (Actor) opera con el sistema en desarrollo, además de la forma, tipo y orden en como los elementos interactúan (operaciones o casos de uso). 
+El diagrama de casos de uso describe actividades que deberán realizar los actores para realizar una tarea.
+
+
+
+
+
+Principales subsistemas funcionales
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Login
+Este subsistema va a estar presente tanto en el usuario Android como en el administrador, pues ambos tendrán que entrar a su aplicación dando sus datos, lo represento como un subsistema para que no se repita en cada uno de los diagramas.
+ 
+
+Datos del club
+En este subsistema el usuario Android va a poder ver todos los datos del club, así como su localización para poder ir cómodamente con google maps y ver la galería de fotos del club.
+ 
+
+Gestión del perfil
+En este apartado el usuario Android podrá cambiar su descripción, su nombre de usuario, su fotografía de perfil y generar su código QR.
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Uso de la app
+En este subsistema es donde el usuario va a poder consumir lo más importante de la aplicación y va a reservar pistas, buscar nuevos usuarios con los que quedar etc.
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+Gestión de instalaciones
+En este subsistema el administrador podrá gestionar el estado de las instalaciones ya que pueden no estar disponibles por reformas o mejoras, también va a gestionar el precio fijado por tramos horarios de cada pista y el precio de sus extras como la luz, sistema de limpieza… Y para finalizar ver informes de contabilidad o información económica por cada pista.
+ 
+Gestionar usuarios
+En este subsistema el administrador podrá ver cómodamente todos los usuarios registrados y gestionarlos.
+ 
+
