@@ -1,4 +1,4 @@
-# Análisis 								
+# Análisis de la solución						
 En esta fase estarán comprendidas las tareas que un software va realizar y en las condiciones en las que va actuar. Para ello nos centraremos en QUÉ va a realizar la aplicación y determinar sus restricciones. Los requisitos de la aplicación serán los siguientes:
 
 ### Requisitos funcionales
