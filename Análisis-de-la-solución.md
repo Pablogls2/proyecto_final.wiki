@@ -19,6 +19,7 @@ pantalla.
 * RF12. A la hora de reservar se seleccionará la instalación, los extras y realizar el pago electrónico.
 * RF13. Para entrar a la instalación se presentará el QR de ficha de usuario. Quedando memorizado la entrada y salida.
 * RF14. Se podrá recibir notificaciones en todo momento.
+* RF15. Poder restablecer la contraseña del usuario.
 
 Los requisitos del sistema del administrado son:
 * RF15. Se podrá gestionar las instalaciones.
