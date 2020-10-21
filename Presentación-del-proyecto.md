@@ -9,6 +9,7 @@ Para gestionar la aplicación principal habrá una aplicación paralela para pc 
 
 # Estudio de mercado
 En este apartado se verán las aplicaciones existentes que son similares a la nuestra y en cierto modo la “competencia”. Las aplicaciones más populares que se asemejan a la nuestra son:
+
 -Playtomic: es la app líder en reserva de pistas de pádel y tenis. Con +300.000 usuarios activos al mes, cuenta con más de 2.000 clubes en 19 países distintos.
 
  ![](https://media-exp1.licdn.com/dms/image/C4D0BAQHfFBQd18gRjQ/company-logo_200_200/0?e=2159024400&v=beta&t=knJFYo5eDKAf1rO9D-fRo_W1IZN8xzmHBCryXzn18MI)
