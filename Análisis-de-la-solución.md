@@ -39,7 +39,7 @@ Los requisitos no funcionales representan restricciones o condiciones que el cli
 * RNF5. El acceso al almacenamiento se hará a través de una API REST desarrollada en SpringBoot y securizada con JWT.
 	
 ### Requisitos de información 
-Los requisitos de información representan entidades e información con las que va a trabajar nuestra aplicación.
+Los requisitos de información representan entidades e información con las que va a trabajar nuestra aplicación TenisClubDroid.
 * RI1.Club. Representa al club y tiene los  datos del club como el nombre, la ubicación y álbum de fotos.
 * RI2.Usuario. Representa a la persona que va a interactuar con la aplicación y tiene datos del usuario como el nickName, contraseña, fotografía, correo electrónico y código QR.
 * RI3.Partido. Representa los objetos de los partidos que los usuarios van a jugar y guardan información como nickname y correo de ambos contrincantes, el resultado y fotografías del partido.
