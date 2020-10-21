@@ -17,7 +17,7 @@ En este apartado se verán las aplicaciones existentes que son similares a la nu
 -Sporttia:  es una app que permite reservar pistas y actividades a través del móvil, sin necesidad de llamar ni desplazarse hasta el centro deportivo. 			     Entre sus actividades están el Pádel, baloncesto, fútbol, tenis, voleibol, yoga, senderismo o danza. La aplicación, disponible para Android e iOS, permite incluso alquilar la calle de una piscina, una sauna o una sesión de fisioterapia.
 
 
-https://www.sporttia.com/images/icons/flat/sporttia.svg
+![](https://www.sporttia.com/images/icons/flat/sporttia.svg)
  
 Pese a la competencia es un mercado muy amplio ya que cada vez más personas prefieren hacer todas las reservas online y así tener bien planificado su deporte favorito y nuestra aplicación será muy útil para ello.
 
