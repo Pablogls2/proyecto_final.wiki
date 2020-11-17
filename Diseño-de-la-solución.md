@@ -1,1 +1,132 @@
-dfg
+# Diseño de la interfaz de usuario y prototipos
+
+En este apartado vamos a ver el diseño de la interfaz de usuario y los prototipos de las dos aplicaciones, la primera para dispositivos móviles y la segunda para PC para la administración de la app móvil.
+Ambas usan una paleta de colores basadas en el azul, para el dispositivo móvil se ha intentado diseñar siguiendo la metodología de material design, dejando pantallas lo más limpias posibles y sin demasiada información que atosigue al usuario. Para la aplicación de administración se ha intentado hacer lo más útil posible y un poco menos decorada ya que está más enfocado a la administración y a la eficiencia.
+
+El logo de la aplicación es el siguiente:
+
+El tipo de letra usada en todo el proyecto ha sido: Sans Serif
+
+Ahora veremos las pantallas de los prototipos explicadas con la herramienta JustInMind.
+
+* Aplicación móvil.
+
+Lo primero que verá el usuario al iniciar la aplicación será este SplashScreen con el logo y nombre de la app.
+
+
+Tras esto, si el usuario tenía una sesión iniciada pasará directamente a la página principal de la aplicación, en el caso contrario tendrá que iniciar sesión con los datos de su cuenta o entrando con su cuenta de Twitter o Google.
+
+
+En el caso de que el usuario no recuerde su contraseña será dirigido a la siguiente ventana, donde siguiendo el proceso de restablecer su contraseña podrá cambiarla y será enviado de nuevo al login.
+
+
+Cuando se trate de un nuevo usuario y no quiera entrar con sus cuentas de twitter o google podrá crearse una cuenta dándole a la opción del login.
+
+
+Esta será la página principal de la aplicación, tiene el nombre, una foto de un tenista y una pequeña bienvenida.
+
+
+Presionando el icono de las 3 barras aparecerá el menú lateral por el que podremos movernos por toda la aplicación.
+
+
+Ahora iremos viendo las distintas partes de la app siguiendo el menú lateral ya comentado.
+
+
+**Club**
+
+En esta ventana veremos el nombre del club, Club de ocio Nudos, su galería de fotos que podremos ver deslizándolas y finalmente un mini mapa que al pulsar en él nos llevara a google maps para poder ir cómodamente.
+
+
+**Contactos**
+
+En el apartado de Contactos podremos ver los usuarios que tenemos guardados para poder hablar y quedar para jugar.
+
+Al pulsar en ellos nos llevará a nuestro chat privado donde podremos hablar e incluso empezar el proceso de reservar una pista. Mediante el campo de escribir y el botón de enviar podremos mandarnos mensajes. Al pulsar sobre el icono de la pelota de tenis nos llevara directamente a hacer una reserva rellenando al contrincante con el del chat.
+
+
+Continuando en la zona de contactos, al mantener pulsado sobre un usuario nos saldrá la opción de eliminarlo.
+
+
+Después de eliminar a un usuario, si nos arrepentimos o si queremos añadir uno nuevo, podemos pulsar el botón flotante del + para ir a la siguiente pantalla. Donde podremos buscar al usuario por su nombre o mediante su QR
+
+
+Para finalizar con los contactos, al pulsar sobre la imagen de ellos podremos ver su perfil.
+
+
+**Reservar**
+
+En este apartado se llevarán a cabo las reservas de las pistas, primero podrá elegir la pista (entre las que estén disponibles) mediante el desplegable (flecha azul), apareciendo su foto y sus extras y opcionalmente añadir un usuario contrincante, para ello pulsando el botón de añadir usuario (flecha naranja).
+
+
+En caso de que haya venido a la reserva mediante el chat con un usuario se rellenará automáticamente, en caso contrario la pantalla de buscar usuario es la siguiente:
+
+
+Tras la primera ventana podrá elegir la fecha y la hora (entre las disponibles):
+
+
+Una vez elegida la fecha y hora se pasará a la ventana de pago, donde se ve el precio total y se dan dos opciones de pago, mediante PayPal, al pulsar sobre él nos llevará a PayPal para hacer la transacción o mediante tarjeta visa o MasterCard, donde nos mostrará los campos para rellenar, una vez pagado nos llevará a la página principal.
+
+
+**Historial**
+
+En este apartado aparecerán todos los partidos que usuario ha jugado, estarán en forma de lista (Card View), donde a simple vista podrá verse el resultado, siendo el rojo el contrincante y azul el usuario, el nombre del adversario y la fecha. Para ver el partido junto con las fotos tomadas pulsaremos sobre él.
+
+
+Las fotos, así como la información del partido será rellenada por el usuario cuando le llegue una notificación en la app una vez haya concluido su reserva de la pista y podrá poner la puntuación de los sets y subir fotos mediante su cámara o desde la galería.
+
+
+**Calendario**
+En este apartado el usuario tendrá un calendario con los partidos o reservas que tenga, para verlos deberá pulsar en el día del calendario y le aparecerán.
+
+
+**Perfil**
+En el perfil el usuario podrá ver su foto, su nombre de usuario, su descripción y pulsando en el botón de código QR ver su código QR para enseñárselo a otro usuario. En esta pantalla también está la opción de cerrar sesión ( al lado de lápiz)
+
+
+Para editar el perfil del usuario pulsará el icono del lápiz y le llevará a la siguiente pestaña, donde pulsando el botón de la cámara le dará a elegir entre elegirla desde la galería o directamente con la cámara, cambiar su nombre (si no está repetido) y modificar su descripción.
+
+
+* Aplicación Administración.
+Esta aplicación es la de la administración y solo será usada por usuarios específicos. Ahora veamos sus pantallas:
+
+**Login**
+
+Al igual que en la app móvil el usuario se encontrará con un login en el que introducir sus datos de acceso.
+
+En caso de haber olvidado su contraseña pulsará en la opción correspondiente y seguirá los pasos (los mismos que en la app móvil).
+
+Si aún no tiene cuenta como administrador podrá crearla fácilmente pulsando en la opción correspondiente.
+
+Una vez introduzca de forma correcta sus datos de acceso pasará a la página principal de la aplicación.
+
+Esta pantalla tiene los accesos (mediante botones) a las distintas partes de la aplicación. Para cerrar su sesión podrá darle al botón de la izquierda rojo.
+
+**Gestionar instalaciones**
+
+En este apartado se mostrarán todas las pistas que tiene el club, mostrando su nombre, foto, estado y precio base por hora. Tiene un buscador en caso de que tenga demasiadas pistas y así poder buscar la que se desea de forma rápida. Ahora veremos las distintas funciones de esta pantalla:
+
+ * Para crear una nueva pista pulsaremos en el botón de “Crear Pista” y aparecerá una ventana de creación, podrá ponerle un nombre, una foto (al pulsar sobre el botón de cambiar saldrá el explorador de Windows), el estado (disponible o no disponible), su precio base, y añadir extras con su precio.
+* Para ver o modificar una pista pulsaremos sobre el nombre de la pista deseada, al hacerlo podremos ver los datos sin más o modificarlos y pulsar el botón verde para guardar los cambios.
+
+* Para eliminar una o varias pistas marcaremos su casilla (flecha) y pulsaremos borrar pista.
+
+**Gestión de reservas**
+
+En esta pantalla se podrán ver y crear PDF sobre las reservas de la aplicación, para ello crearemos nuestro filtro personalizado pudiendo filtrar entre fechas, por pistas y por precio inferior o superior. Una vez tengamos el filtro hecho pulsaremos “ver” y si hay reservas que coincidan con el filtro se rellenará la tabla, una vez rellena se podrá pasar a PDF.
+
+**Gestión de usuarios**
+
+En este apartado se podrán ver a todos los usuarios de la aplicación, podrá ir pasando entre las páginas de usuarios con las flechas de abajo o buscar al usuario que quiera con el buscador. Se podrá mirar el correo, nombre y una contraseña resumida del usuario. Activando el checkbox del usuario se podrá borrar o inhabilitar del sistema.
+
+**Informes**
+
+De forma similar a las reservas en este apartado se podrán crear informes de contabilidad, el filtro aquí será la pista y el mes (pudiendo elegir todo el año), una vez hecho el filtro se podrá ver en la tabla cada registro de la pista con el usuario, fecha y precio y después crear un PDF.
+
+
+**Precio por tramo horario**
+
+En este apartado el administrador podrá marcar unos precios dependiendo del tramo horario en el que se encuentre la reserva para encarecerla. Para crear un tramo horario elegirá una hora inicial, una final y el precio, al pulsar el botón de añadir se añadirá a la tabla y se aplicará en la aplicación móvil.
+
+**Club**
+
+En este apartado el administrador podrá modificar los datos del club o simplemente verlos. Para modificarlos pulsará el botón de modificar para hacer todos los campos editables y aparecerán dos nuevos botones para añadir o eliminar fotografías del club, una vez modificado para poder guardar los cambios volveremos a pulsar el botón de modificar.
