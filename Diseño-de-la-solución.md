@@ -211,6 +211,34 @@ En este apartado el administrador podrá marcar unos precios dependiendo del tra
 
 ![](https://github.com/Pablogls2/proyecto_final/blob/main/escenarios_prototipo/44.png)
 
+
+
 En este apartado el administrador podrá modificar los datos del club o simplemente verlos. Para modificarlos pulsará el botón de modificar para hacer todos los campos editables y aparecerán dos nuevos botones para añadir o eliminar fotografías del club, una vez modificado para poder guardar los cambios volveremos a pulsar el botón de modificar.
 
 ![](https://github.com/Pablogls2/proyecto_final/blob/main/escenarios_prototipo/45.png)
+
+
+# 2.Diagrama de Clases
+
+Con los requisitos de información y los casos de uso se relacionan las entidades importantes en clases. De este modo se muestra la estructura del sistema con sus clases, atributos, métodos y relaciones entre ellos.
+
+![](https://github.com/Pablogls2/proyecto_final/blob/main/Graficos/Diagrama%20de%20clase.png)
+
+
+# 3.Diseño de la persistencia de la información
+
+Con los requisitos de información y el diagrama de clase podemos extraer las entidades que necesitan ser persistentes. En este proyecto voy a utilizar un modelo no relacional, es decir NoSQL, utilizando Firebase como base de datos, los motivos de mi elección son los siguientes beneficios:
+
+
+* Modelado de datos: al no ser SQL no tiene que seguir sus reglas por lo que al modelar los datos se pueden adaptar más a los casos de usos y los requisitos de la aplicación. Por ejemplo, nuestro club tendrá un álbum de fotos que en un modelo SQL tendría que hacer uso de varias tablas y relaciones y en el modelo NoSQL se podrá simplemente usar una Lista de imágenes.
+
+
+*  Rendimiento: las bases de datos NoSQL suelen funcionar mejor que las bases de datos SQL, y en concreto Firebase puede realizar de forma sencilla la visualización de datos en tiempo real para la aplicación, y al estar asociada con Google le da un añadido de confianza en cuanto eficiencia y seguridad.
+
+
+* Flexibilidad: al utilizar archivos JSON los campos se pueden variar de un documento a otro de una forma sencilla y de esta forma si con el tiempo se tienen que modificar no supondrá un desafío para el equipo de desarrollo como sí lo tendría al usar un modelo SQL. Además, los modelos NoSQL se adaptan mejor a las arquitecturas de microservicios (nuestro caso).
+
+
+Una vez vista la justificación del modelo de persistencia de la información veremos el diagrama, al ser NoSQL será muy parecido al diagrama de clases.
+
+![](https://github.com/Pablogls2/proyecto_final/blob/main/Graficos/diagrama_persistencia.png)
