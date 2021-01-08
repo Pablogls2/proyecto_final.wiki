@@ -5,3 +5,4 @@
 1. [Diseño de la solucion](https://github.com/Pablogls2/proyecto_final/wiki/Dise%C3%B1o-de-la-soluci%C3%B3n)
 1. [Implementacion de la solucion](https://github.com/Pablogls2/proyecto_final/wiki/Implementacion-de-la-solucion)
 1. [Testeo y pruebas](https://github.com/Pablogls2/proyecto_final/wiki/Testeo-y-pruebas)
+1. [Lanzamiento y puesta en marcha](https://github.com/Pablogls2/proyecto_final/wiki/Lanzamiento-y-puesta-en-marcha)
