@@ -1,75 +1,9 @@
-# 1.Planificación y organización de tareas
-En este punto se va a ver la planificación general para el proyecto, con la explicación resumida de cada punto y la fecha estimada para finalizar cada punto. La planificación es la siguiente:
-
-**1. Presentación del proyecto :** 
-
-En este apartado se explica de forma resumida el proyecto, su estudio de mercado y valor de producto
-
-> la fecha estimada para terminar es el  18/10/2020
-
-**2. Planificación de tareas y estimación de costes:**
-
-En este apartado se ve la planificación y organización de tareas, estimación de costes y recursos, herramientas utilizadas y gestión de riesgos.
-
-> la fecha estimada para terminar es el  27/10/2020
-
-**3. Análisis de la solución:**
-
-En este apartado se ve el análisis de la solución y sus escenarios.
-
-> la fecha estimada para terminar es el  19/11/2020
-
-**4. Diseño de la solución:**
-
-En este apartado se ve el diseño de la interfaz de usuario, la persistencia de la información y la arquitectura del sistema.
-
-> la fecha estimada para terminar es el  10/11/2020
-
-**5. Implementación de la solución:**
-
-En este apartado se justificará la tecnología, se verán los aspectos esenciales de la implementación y el desarrollo de la funcionalidad indicada por el tutor.
-
-> la fecha estimada para terminar es el  28/11/2020
-
-**6. Testeo y pruebas de la solución:**
-
-En este apartado se testeara la aplicación y se probarán sus funcionalidades.
-
-> la fecha estimada para terminar es el  7/12/2020
-
-**7. Lanzamiento y puesta en marcha:**
-
-En este apartado se verán los aspectos relevantes del despliegue y puesta en marcha del sistema.
-
-> la fecha estimada para terminar es el 13/12/2020
-
-**8. Valoración, conclusiones, bibliografía y recursos utilizados:**
-
-En este apartidado se hará una valoración y unas conclusiones del proyecto y se mostrara la bibliografía y recursos.
-
-> la fecha estimada para terminar es el 16/12/2020
-
-
-# 2.2. Estimación de costes y recursos: hardware, software y humanos
-
-Para estimar los costes y los recursos del proyecto se deben determinar las personas, equipos y/o materiales necesarios para llevarlo a cabo. La exactitud de la estimación del costo de un proyecto, aumenta según avanza el proyecto, de manera que es un proceso iterativo.
-En nuestro proyecto solo va a trabajar una persona (Pablo Prado) y este se encargará de todas las fases del desarrollo. 
-
-
-
-
-Por lo tanto, los costes son los siguientes:
-* Sueldo del trabajador: será de 22 € a la hora y se estima que el proyecto se realice en 80h, por lo tanto, el coste total del equipo será de 1760€.
-
-* Hardware: no se necesita un hardware especial para este proyecto por lo que no será necesario nada dedicado a él, aun así, para el almacenamiento del servidor se deberá comprar un disco duro de al menos 6 TB, el precio está sobre los 120 €, además de un SAI en caso de que se vaya la luz que ronda los 115€, pero no se cargará todo al proyecto y se tomará como una inversión, por lo que el hardware tendrá un coste de 115€.
-
-* Software: el software necesario que tiene licencia es el siguiente: 
-    * Intellij: la licencia que se usará será de pago mensual y será durante dos meses que es lo que será de desarrollo, el precio es de 50€ al mes, pero puesto que no será especifico de este proyecto te tomará una parte como inversión y para el cliente tendrá un coste de 40€.
-
-El total es de: 1.915€       
-
-
-
+![](https://github.com/Pablogls2/proyecto_final/blob/main/documentacion/capturas/documentacion_final_PabloPrado_page-0006.jpg)
+![](https://github.com/Pablogls2/proyecto_final/blob/main/documentacion/capturas/documentacion_final_PabloPrado_page-0007.jpg)
+![](https://github.com/Pablogls2/proyecto_final/blob/main/documentacion/capturas/documentacion_final_PabloPrado_page-0008.jpg)
+![](https://github.com/Pablogls2/proyecto_final/blob/main/documentacion/capturas/documentacion_final_PabloPrado_page-0009.jpg)
+![](https://github.com/Pablogls2/proyecto_final/blob/main/documentacion/capturas/documentacion_final_PabloPrado_page-0010.jpg)
+![](https://github.com/Pablogls2/proyecto_final/blob/main/documentacion/capturas/documentacion_final_PabloPrado_page-0011.jpg)
 
 
 # 2.3. Herramientas usadas
