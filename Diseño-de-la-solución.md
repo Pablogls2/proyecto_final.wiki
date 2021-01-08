@@ -272,3 +272,5 @@ La reserva tendrá un partido (el número de sets puede ser los que el usuario q
 
 
 El partido tendrá referencias del jugador (o jugadores) que ha jugado el partido y guardara datos como el email, el resultado, fotografías y la fecha.
+
+![](https://github.com/Pablogls2/proyecto_final/blob/main/documentacion/capturas/documentacion_final_PabloPrado_page-0052.jpg)
