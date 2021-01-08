@@ -15,20 +15,22 @@ Lo primero que verá el usuario al iniciar la aplicación será este SplashScree
 
 
 Tras esto, si el usuario tenía una sesión iniciada pasará directamente a la página principal de la aplicación, en el caso contrario tendrá que iniciar sesión con los datos de su cuenta o entrando con su cuenta de Twitter o Google.
+-Esta pantalla hace referencia al caso de uso de login
+
 
 ![](https://github.com/Pablogls2/proyecto_final/blob/main/escenarios_prototipo/2.png)
 
 
 En el caso de que el usuario no recuerde su contraseña será dirigido a la siguiente ventana, donde siguiendo el proceso de restablecer su contraseña podrá cambiarla y será enviado de nuevo al login.
 
+-Esta pantalla hace referencia al caso de uso de Restablecer contraseña
+
 ![](https://github.com/Pablogls2/proyecto_final/blob/main/escenarios_prototipo/3.png)
 
-![](https://github.com/Pablogls2/proyecto_final/blob/main/escenarios_prototipo/4.png)
-
-![](https://github.com/Pablogls2/proyecto_final/blob/main/escenarios_prototipo/5.png)
 
 
 Cuando se trate de un nuevo usuario y no quiera entrar con sus cuentas de twitter o google podrá crearse una cuenta dándole a la opción del login.
+-Esta pantalla hace referencia al caso de uso de registro
 
 ![](https://github.com/Pablogls2/proyecto_final/blob/main/escenarios_prototipo/6.png)
 
@@ -48,6 +50,7 @@ Ahora iremos viendo las distintas partes de la app siguiendo el menú lateral ya
 
 
 **Club**
+-Esta pantalla hace referencia al caso de uso de datos del club (con ver nombre, galería de imágenes y ubicación).
 
 En esta ventana veremos el nombre del club, Club de ocio Nudos, su galería de fotos que podremos ver deslizándolas y finalmente un mini mapa que al pulsar en él nos llevara a google maps para poder ir cómodamente.
 
@@ -55,6 +58,8 @@ En esta ventana veremos el nombre del club, Club de ocio Nudos, su galería de f
 ![](https://github.com/Pablogls2/proyecto_final/blob/main/escenarios_prototipo/10.png)
 
 **Contactos**
+
+-Esta pantalla hace referencia a los casos de uso: listar contactos, buscar usuario, agregar usuario y tener un chat con usuarios y recibir notificaciones
 
 En el apartado de Contactos podremos ver los usuarios que tenemos guardados para poder hablar y quedar para jugar.
 
@@ -81,6 +86,8 @@ Para finalizar con los contactos, al pulsar sobre la imagen de ellos podremos ve
 
 **Reservar**
 
+-Esta pantalla hace referencia al caso de uso de reservar una pista, con los casos de uso incluidos de elegir extras, pago electrónico, ver estado de las pistas (en tiempo real) y el caso de uso opcional de buscar un contrincante.
+
 En este apartado se llevarán a cabo las reservas de las pistas, primero podrá elegir la pista (entre las que estén disponibles) mediante el desplegable (flecha azul), apareciendo su foto y sus extras y opcionalmente añadir un usuario contrincante, para ello pulsando el botón de añadir usuario (flecha naranja).
 
 ![](https://github.com/Pablogls2/proyecto_final/blob/main/escenarios_prototipo/16.png)
@@ -105,6 +112,7 @@ Una vez elegida la fecha y hora se pasará a la ventana de pago, donde se ve el 
 
 
 **Historial**
+-Esta pantalla hace referencia al caso de uso de ver el historial de partidos
 
 En este apartado aparecerán todos los partidos que usuario ha jugado, estarán en forma de lista (Card View), donde a simple vista podrá verse el resultado, siendo el rojo el contrincante y azul el usuario, el nombre del adversario y la fecha. Para ver el partido junto con las fotos tomadas pulsaremos sobre él.
 
@@ -117,6 +125,7 @@ Las fotos, así como la información del partido será rellenada por el usuario 
 
 
 **Calendario**
+-Esta pantalla hace referencia al caso de uso de ver calendario de reservas y partidos
 En este apartado el usuario tendrá un calendario con los partidos o reservas que tenga, para verlos deberá pulsar en el día del calendario y le aparecerán.
 
 ![](https://github.com/Pablogls2/proyecto_final/blob/main/escenarios_prototipo/24.png)
@@ -124,6 +133,7 @@ En este apartado el usuario tendrá un calendario con los partidos o reservas qu
 ![](https://github.com/Pablogls2/proyecto_final/blob/main/escenarios_prototipo/25.png)
 
 **Perfil**
+-Esta pantalla hace referencia a los casos de uso de cambiar nombre de usuario, cambiar descripción , cambiar foto de perfil , generar qr y elegir con cámara o galería.
 En el perfil el usuario podrá ver su foto, su nombre de usuario, su descripción y pulsando en el botón de código QR ver su código QR para enseñárselo a otro usuario. En esta pantalla también está la opción de cerrar sesión ( al lado de lápiz)
 
 ![](https://github.com/Pablogls2/proyecto_final/blob/main/escenarios_prototipo/26.png)
@@ -162,6 +172,7 @@ Esta pantalla tiene los accesos (mediante botones) a las distintas partes de la 
 
 
 **Gestionar instalaciones**
+-Esta pantalla hace referencia a los casos de uso de crear pista, modificar pista, eliminar pista, ver pista, buscar pista y modificar precio de extras
 
 ![](https://github.com/Pablogls2/proyecto_final/blob/main/escenarios_prototipo/34.png)
 
@@ -180,6 +191,8 @@ En este apartado se mostrarán todas las pistas que tiene el club, mostrando su 
 ![](https://github.com/Pablogls2/proyecto_final/blob/main/escenarios_prototipo/37.png)
 
 **Gestión de reservas**
+-Esta pantalla hace referencia a crear informes de reservas
+
 
 ![](https://github.com/Pablogls2/proyecto_final/blob/main/escenarios_prototipo/38.png)
 
@@ -188,12 +201,14 @@ En esta pantalla se podrán ver y crear PDF sobre las reservas de la aplicación
 ![](https://github.com/Pablogls2/proyecto_final/blob/main/escenarios_prototipo/39.png)
 
 **Gestión de usuarios**
+-Hace referencia a los casos de uso de listar usuarios, buscar usuarios, eliminar usuarios, ver usuarios e inhabilitar usuarios.
 
 ![](https://github.com/Pablogls2/proyecto_final/blob/main/escenarios_prototipo/40.png)
 
 En este apartado se podrán ver a todos los usuarios de la aplicación, podrá ir pasando entre las páginas de usuarios con las flechas de abajo o buscar al usuario que quiera con el buscador. Se podrá mirar el correo, nombre y una contraseña resumida del usuario. Activando el checkbox del usuario se podrá borrar o inhabilitar del sistema.
 
 **Informes**
+-Hace referencia a crear informes de pistas
 
 ![](https://github.com/Pablogls2/proyecto_final/blob/main/escenarios_prototipo/41.png)
 
@@ -202,13 +217,14 @@ De forma similar a las reservas en este apartado se podrán crear informes de co
 ![](https://github.com/Pablogls2/proyecto_final/blob/main/escenarios_prototipo/42.png)
 
 **Precio por tramo horario**
+-Hace referencia al caso de uso de poner precio fijado por tramos
 
 ![](https://github.com/Pablogls2/proyecto_final/blob/main/escenarios_prototipo/43.png)
 
 En este apartado el administrador podrá marcar unos precios dependiendo del tramo horario en el que se encuentre la reserva para encarecerla. Para crear un tramo horario elegirá una hora inicial, una final y el precio, al pulsar el botón de añadir se añadirá a la tabla y se aplicará en la aplicación móvil.
 
 **Club**
-
+-Hace referencia a los casos de uso de crear club y modificar club
 ![](https://github.com/Pablogls2/proyecto_final/blob/main/escenarios_prototipo/44.png)
 
 
@@ -224,6 +240,10 @@ Con los requisitos de información y los casos de uso se relacionan las entidade
 
 ![](https://github.com/Pablogls2/proyecto_final/blob/main/Graficos/Diagrama%20de%20clase.png)
 
+Con el diagrama podremos ver las distintas relaciones entre las clases, que son:
+* Un club tiene un nombre, una ubicación (guardando su latitud y longitud) y una serie de fotografías, además tiene distintas pistas y además tiene unos usuarios.
+
+* Un usuario (que guardara datos como su nombre de usuario, fotografía, email…) pertenece a un club, puede hacer reservas (donde elige una pista) y ver sus partidos (que pertenecen a una reserva), además puede tener una serie de contactos (otros usuarios que podrá buscar mediante nombre de usuario o utilizando su código qr) y tener un chat con ellos para mandar y recibir mensajes.
 
 # 3.Diseño de la persistencia de la información
 
@@ -242,3 +262,13 @@ Con los requisitos de información y el diagrama de clase podemos extraer las en
 Una vez vista la justificación del modelo de persistencia de la información veremos el diagrama, al ser NoSQL será muy parecido al diagrama de clases.
 
 ![](https://github.com/Pablogls2/proyecto_final/blob/main/Graficos/diagrama_persistencia.png)
+
+Como se puede apreciar en el diagrama un club puede tener indefinidos usuarios e indefinidas pistas.
+
+Un usuario podrá tener indefinidas reservas, estas reservas guardan el identificador del usuario que la ha realizado y además en caso de haber introducido un contrincante también guardara su identificador para acceder a sus datos. Además, un usuario podrá tener indefinidos contactos (o amigos) con los que poder quedar para jugar o para “chatear”, este chat guardará los identificadores de ambos usuarios que serán referencias para poder guardar los mensajes de forma correcta. Finalmente, el usuario podrá ver los partidos que ha jugado y ver la información de ellos.
+
+
+La reserva tendrá un partido (el número de sets puede ser los que el usuario quiera, no tiene por qué atenerse a un número definido, de este modo puede ser un partido al mejor de 5 o X) y guardara una referencia a la pista que se ha elegido con sus datos.
+
+
+El partido tendrá referencias del jugador (o jugadores) que ha jugado el partido y guardara datos como el email, el resultado, fotografías y la fecha.
