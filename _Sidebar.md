@@ -6,3 +6,4 @@
 1. [Implementacion de la solucion](https://github.com/Pablogls2/proyecto_final/wiki/Implementacion-de-la-solucion)
 1. [Testeo y pruebas](https://github.com/Pablogls2/proyecto_final/wiki/Testeo-y-pruebas)
 1. [Lanzamiento y puesta en marcha](https://github.com/Pablogls2/proyecto_final/wiki/Lanzamiento-y-puesta-en-marcha)
+1. [Valoracion y conclusiones](https://github.com/Pablogls2/proyecto_final/wiki/Valoracion-y-conclusiones)
