@@ -35,8 +35,8 @@ Los requisitos no funcionales representan restricciones o condiciones que el cli
 * RNF1. Todos los datos se almacenarán remotamente en un servidor.
 * RNF2. La autorización se hará utilizando el sistema de Firebase.
 * RNF3. Las aplicaciones móviles deben ser multiplataforma y funcionar en Android o iOS, utilizando Kotlin Native.
-* RNF4. Los datos se almacenarán en la base de datos PostgreSQL.
-* RNF5. El acceso al almacenamiento se hará a través de una API REST desarrollada en SpringBoot y securizada con JWT.
+* RNF4. Los datos se almacenarán en la base de datos de Firebase.
+* RNF5. El acceso al almacenamiento se hará a través del servicio de Firebase.
 	
 ### Requisitos de información 
 Los requisitos de información representan entidades e información con las que va a trabajar nuestra aplicación TenisClubDroid.
@@ -44,103 +44,12 @@ Los requisitos de información representan entidades e información con las que 
 * RI2.Usuario. Representa a la persona que va a interactuar con la aplicación y tiene datos del usuario como el nickName, contraseña, fotografía, correo electrónico y código QR.
 * RI3.Partido. Representa los objetos de los partidos que los usuarios van a jugar y guardan información como nickname y correo de ambos contrincantes, el resultado y fotografías del partido.
 * RI4.Pistas. Representan las pistas del club y tienen datos como  los extras que se pueden elegir ( luz, sistema de limpieza, tipo de suelo) , estado ( disponible o no disponible) y precio.
+* RI5.Reserva. Representan las reservas realizadas por el usuario, tiene datos como la pista donde se va a jugar, los extras, los identificadores del usuario que ha realizado la reserva y del adversario (si existe), la fecha, el precio y un identificador de la reserva.
 
-
-# Análisis de escenarios
-## Casos de uso
-En este apartado veremos los casos de uso del sistema, los cuales describirán una acción o actividad, dichos casos de uso son extraídos de los requisitos funcionales de nuestro sistema.
-
-**Actores del sistema**
-
-Los actores del sistema son todas las entidades externas al sistema e interactúa con el demandando tareas. Incluye a usuarios físicos y no físicos externos al sistema. Los actores de la aplicación son:
-
-![](https://github.com/Pablogls2/proyecto_final/blob/main/Graficos/Usuario%20Android.png)    
-Usuario Android. Se trata de un usuario normal con una cuenta registrada que interacciona con la aplicación 			 
-Android para reservar pistas, quedar con contactos, etc.
-
-![](https://github.com/Pablogls2/proyecto_final/blob/main/Graficos/Usuario%20sin%20registrar.png)
-
-Usuario no registrado. Este tipo de usuario no podrá acceder a la aplicación Android hasta que no formalice una cuenta, tras ello se convertirá en un usuario Android.
-
-
-![](https://github.com/Pablogls2/proyecto_final/blob/main/Graficos/Usuario%20Admin.png)
-
-Administrador. Este es un usuario especial que interactuará con la aplicación de administración para gestionar el sistema principal.
-
-### Diagramas de casos de uso
-El diagrama de casos de uso representa la forma en como un Cliente (Actor) opera con el sistema en desarrollo, además de la forma, tipo y orden en como los elementos interactúan (operaciones o casos de uso). 
-El diagrama de casos de uso describe actividades que deberán realizar los actores para realizar una tarea.
-
-
-
-
-**Principales subsistemas funcionales**
- 
-![](https://github.com/Pablogls2/proyecto_final/blob/main/Graficos/Subsistema1.png)
-
-![](https://github.com/Pablogls2/proyecto_final/blob/main/Graficos/Subsistema2.png)
-
-![](https://github.com/Pablogls2/proyecto_final/blob/main/Graficos/Subsistema3.png)
-
-
-
-**Login**
-
-Este subsistema va a estar presente tanto en el usuario Android como en el administrador, pues ambos tendrán que entrar a su aplicación dando sus datos, lo represento como un subsistema para que no se repita en cada uno de los diagramas.
-![](https://github.com/Pablogls2/proyecto_final/blob/main/Graficos/Login.png)
-
-**Datos del club**
-
-En este subsistema el usuario Android va a poder ver todos los datos del club, así como su localización para poder ir cómodamente con google maps y ver la galería de fotos del club.
- 
-![](https://github.com/Pablogls2/proyecto_final/blob/main/Graficos/Datos%20del%20club.png)
-
-**Gestión del perfil**
-
-En este apartado el usuario Android podrá cambiar su descripción, su nombre de usuario, su fotografía de perfil y generar su código QR.
- 
-![](https://github.com/Pablogls2/proyecto_final/blob/main/Graficos/Gestion%20perfil.png)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-**Uso de la app**
-
-En este subsistema es donde el usuario va a poder consumir lo más importante de la aplicación y va a reservar pistas, buscar nuevos usuarios con los que quedar etc.
- ![](https://github.com/Pablogls2/proyecto_final/blob/main/Graficos/Uso%20de%20la%20app.png)
-
-
-
-
-
-
-
-
-
-
-
-
-
-**Gestión de instalaciones**
-
-En este subsistema el administrador podrá gestionar el estado de las instalaciones ya que pueden no estar disponibles por reformas o mejoras, también va a gestionar el precio fijado por tramos horarios de cada pista y el precio de sus extras como la luz, sistema de limpieza… Y para finalizar ver informes de contabilidad o información económica por cada pista.
-
-![](https://github.com/Pablogls2/proyecto_final/blob/main/Graficos/Gestion%20de%20instalaciones.png)
- 
-**Gestionar usuarios**
-
-En este subsistema el administrador podrá ver cómodamente todos los usuarios registrados y gestionarlos.
-
-![](https://github.com/Pablogls2/proyecto_final/blob/main/Graficos/Gestionar%20usuarios.png)
- 
-
+![](https://github.com/Pablogls2/proyecto_final/blob/main/documentacion/capturas/documentacion_final_PabloPrado_page-0019.jpg)
+![](https://github.com/Pablogls2/proyecto_final/blob/main/documentacion/capturas/documentacion_final_PabloPrado_page-0020.jpg)
+![](https://github.com/Pablogls2/proyecto_final/blob/main/documentacion/capturas/documentacion_final_PabloPrado_page-0021.jpg)
+![](https://github.com/Pablogls2/proyecto_final/blob/main/documentacion/capturas/documentacion_final_PabloPrado_page-0022.jpg)
+![](https://github.com/Pablogls2/proyecto_final/blob/main/documentacion/capturas/documentacion_final_PabloPrado_page-0023.jpg)
+![](https://github.com/Pablogls2/proyecto_final/blob/main/documentacion/capturas/documentacion_final_PabloPrado_page-0024.jpg)
+![](https://github.com/Pablogls2/proyecto_final/blob/main/documentacion/capturas/documentacion_final_PabloPrado_page-0025.jpg)
