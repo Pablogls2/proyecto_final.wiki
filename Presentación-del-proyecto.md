@@ -22,6 +22,20 @@ En este apartado se verán las aplicaciones existentes que son similares a la nu
  
 Pese a la competencia es un mercado muy amplio ya que cada vez más personas prefieren hacer todas las reservas online y así tener bien planificado su deporte favorito y nuestra aplicación será muy útil para ello.
 
+Ahora veremos un análisis DAFO para tener una imagen más amplia de nuestra aplicación. En este DAFO podremos ver las debilidades, amenazas, fortalezas y finalmente las oportunidades de la aplicación.
+
+* Debilidades: residen en la novedad del producto, nuestra aplicación se va a enfrentar a varios competidores que ya están asentados en el mercado y tendremos buscar nuestro lugar en él.
+
+*  Amenazas: las amenazas de la app es la gran variedad de aplicaciones que sirven para lo mismo y que ya están asentadas en el mercado.
+
+* Fortalezas: nuestra fortaleza un diseño simple pero que brinda toda la información que el usuario necesita ver sin crear molestias y permite en una sola aplicación tener un control de las pistas reservadas como de nuestros amigos con los que solemos jugar.
+
+* Oportunidades: nuestra mayor oportunidad es que el mercado que afecta a nuestra aplicación es muy amplio y cada vez lo va a ser más, pues cada vez menos gente quiere ir en persona para hacer una reserva de una pista. 
+
+Con este DAFO hemos vistos los puntos flacos a mejorar de la aplicación y nuestros puntos fuertes que tenemos que potenciar para que nuestra aplicación sea todo un éxito. 
+
+Finalmente veremos el público al que va dirigida TenisCLubDroid. 
+Nuestro público comprende a personas mayores de 18 (para poder realizar la reserva) y personas 50 que o bien quieran jugar al tenis con sus amigos o por ejemplo padres que quieren jugar con sus hijos.
 
 # Valor del producto
 Existen varias aplicaciones similares como hemos podido ver, pero algunas de las características que diferencian a nuestro producto del resto es el diseño minimalista e intuitivo de la aplicación donde el usuario podrá ver fácilmente su calendario de partidos, los contactos con los que habla y suele quedar para jugar y la facilidad para reservar pistas y pagar electrónicamente.
