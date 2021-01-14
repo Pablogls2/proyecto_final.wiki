@@ -238,7 +238,7 @@ En este apartado el administrador podrá modificar los datos del club o simpleme
 
 Con los requisitos de información y los casos de uso se relacionan las entidades importantes en clases. De este modo se muestra la estructura del sistema con sus clases, atributos, métodos y relaciones entre ellos.
 
-![](https://github.com/Pablogls2/proyecto_final/blob/main/Graficos/Diagrama%20de%20clase.png)
+![](https://github.com/Pablogls2/proyecto_final/blob/main/documentacion/capturas/Diagrama%20de%20clase_v3.png)
 
 Con el diagrama podremos ver las distintas relaciones entre las clases, que son:
 * Un club tiene un nombre, una ubicación (guardando su latitud y longitud) y una serie de fotografías, además tiene distintas pistas y además tiene unos usuarios.
