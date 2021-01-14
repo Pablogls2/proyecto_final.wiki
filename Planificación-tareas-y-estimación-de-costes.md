@@ -2,9 +2,9 @@
 ![](https://github.com/Pablogls2/proyecto_final/blob/main/documentacion/capturas/documentacion_final_PabloPradoRuiz%20_page-0007.jpg)
 ![](https://github.com/Pablogls2/proyecto_final/blob/main/documentacion/capturas/documentacion_final_PabloPradoRuiz%20_page-0008.jpg)
 ![](https://github.com/Pablogls2/proyecto_final/blob/main/documentacion/capturas/documentacion_final_PabloPradoRuiz%20_page-0009.jpg)
-![](https://github.com/Pablogls2/proyecto_final/blob/main/documentacion/capturas/documentacion_final_PabloPradoRuiz%20_page-00010.jpg)
-![](https://github.com/Pablogls2/proyecto_final/blob/main/documentacion/capturas/documentacion_final_PabloPradoRuiz%20_page-00011.jpg)
-![](https://github.com/Pablogls2/proyecto_final/blob/main/documentacion/capturas/documentacion_final_PabloPradoRuiz%20_page-00012.jpg)
+![](https://github.com/Pablogls2/proyecto_final/blob/main/documentacion/capturas/documentacion_final_PabloPradoRuiz%20_page-0010.jpg)
+![](https://github.com/Pablogls2/proyecto_final/blob/main/documentacion/capturas/documentacion_final_PabloPradoRuiz%20_page-0011.jpg)
+![](https://github.com/Pablogls2/proyecto_final/blob/main/documentacion/capturas/documentacion_final_PabloPradoRuiz%20_page-0012.jpg)
 
 
 # 2.3. Herramientas usadas
