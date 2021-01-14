@@ -46,10 +46,11 @@ Los requisitos de información representan entidades e información con las que 
 * RI4.Pistas. Representan las pistas del club y tienen datos como  los extras que se pueden elegir ( luz, sistema de limpieza, tipo de suelo) , estado ( disponible o no disponible) y precio.
 * RI5.Reserva. Representan las reservas realizadas por el usuario, tiene datos como la pista donde se va a jugar, los extras, los identificadores del usuario que ha realizado la reserva y del adversario (si existe), la fecha, el precio y un identificador de la reserva.
 
-![](https://github.com/Pablogls2/proyecto_final/blob/main/documentacion/capturas/documentacion_final_PabloPrado_page-0019.jpg)
-![](https://github.com/Pablogls2/proyecto_final/blob/main/documentacion/capturas/documentacion_final_PabloPrado_page-0020.jpg)
-![](https://github.com/Pablogls2/proyecto_final/blob/main/documentacion/capturas/documentacion_final_PabloPrado_page-0021.jpg)
-![](https://github.com/Pablogls2/proyecto_final/blob/main/documentacion/capturas/documentacion_final_PabloPrado_page-0022.jpg)
-![](https://github.com/Pablogls2/proyecto_final/blob/main/documentacion/capturas/documentacion_final_PabloPrado_page-0023.jpg)
-![](https://github.com/Pablogls2/proyecto_final/blob/main/documentacion/capturas/documentacion_final_PabloPrado_page-0024.jpg)
-![](https://github.com/Pablogls2/proyecto_final/blob/main/documentacion/capturas/documentacion_final_PabloPrado_page-0025.jpg)
+![](https://github.com/Pablogls2/proyecto_final/blob/main/documentacion/capturas/documentacion_final_PabloPradoRuiz%20_page-0019.jpg)
+![](https://github.com/Pablogls2/proyecto_final/blob/main/documentacion/capturas/documentacion_final_PabloPradoRuiz%20_page-0020.jpg)
+![](https://github.com/Pablogls2/proyecto_final/blob/main/documentacion/capturas/documentacion_final_PabloPradoRuiz%20_page-0021.jpg)
+![](https://github.com/Pablogls2/proyecto_final/blob/main/documentacion/capturas/documentacion_final_PabloPradoRuiz%20_page-0022.jpg)
+![](https://github.com/Pablogls2/proyecto_final/blob/main/documentacion/capturas/documentacion_final_PabloPradoRuiz%20_page-0023.jpg)
+![](https://github.com/Pablogls2/proyecto_final/blob/main/documentacion/capturas/documentacion_final_PabloPradoRuiz%20_page-0024.jpg)
+![](https://github.com/Pablogls2/proyecto_final/blob/main/documentacion/capturas/documentacion_final_PabloPradoRuiz%20_page-0025.jpg)
+![](https://github.com/Pablogls2/proyecto_final/blob/main/documentacion/capturas/documentacion_final_PabloPradoRuiz%20_page-0026.jpg)
